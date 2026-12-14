@@ -5,7 +5,7 @@ import {
   Home,
   LayoutDashboard,
   ShoppingCart,
-} from "lucide-react";
+} from "lucide-react";`
 
 const projects = [
   {
