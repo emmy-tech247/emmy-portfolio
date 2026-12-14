@@ -18,10 +18,10 @@ const projects = [
     tags: ["Next.js", "React", "Tailwind CSS"],
   },
   {
-    title: "Portfolio",
+    title: "Revotech Global Technologies",
     Icon: LayoutDashboard,
-    img: "/projects/portfolio.png",
-    live: "https://emmanuel-portfolios.netlify.app/",
+    img: "/projects/revotech.png",
+    live: "https://emmy-web-studio.netlify.app",
     code: "https://github.com/emmy-tech247/emmanuel-alao-portfolio",
     desc: "A modern and responsive portfolio website designed to showcase proffessional skills, featured projects and a compelling online presence.",
     tags: ["React", "Next.js", "TypeScript"],
