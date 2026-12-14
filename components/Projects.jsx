@@ -21,9 +21,9 @@ const projects = [
     title: "Revotech Global Technologies",
     Icon: LayoutDashboard,
     img: "/projects/revotech.png",
-    live: "https://emmy-web-studio.netlify.app",
-    code: "https://github.com/emmy-tech247/emmanuel-alao-portfolio",
-    desc: "A modern and responsive portfolio website designed to showcase proffessional skills, featured projects and a compelling online presence.",
+    live: "https://revotech-global.netlify.app/",
+    code: "https://github.com/emmy-tech247/emmy-web-studio",
+    desc: "Revotech Global Technologies is a web development agency building modern, responsive websites, web applications, business management systems, and digital solutions for businesses in Nigeria and worldwide..",
     tags: ["React", "Next.js", "TypeScript"],
   },
   {
