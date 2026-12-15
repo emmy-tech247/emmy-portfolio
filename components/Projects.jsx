@@ -26,17 +26,7 @@ const projects = [
     desc: "Revotech Global Technologies is a web development agency building modern, responsive websites, web applications, business management systems, and digital solutions for businesses",
     tags: ["React", "Next.js", "TypeScript"],
   },
-  {
-    title: "Loan Management Platform Using PHP",
-    Icon: Home,
-    img: "/projects/dcg.PNG",
-    live: "https://dcgcoop.com.ng/",
-    code: "https://github.com/emmy-tech247/Loan-Management-System",
-    desc: "A loan management system designed to streamline loan applications, member records, approvals, repayments, transactions, and administrative workflows through a digital platform.",
-    tags: ["PHP", "HTML", "CSS", "MYSQL"],
-  },
 
- 
   {
     title: "Crestwood International School ",
     Icon: Home,
@@ -47,6 +37,16 @@ const projects = [
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
   },
 
+  {
+    title: "Loan Management Platform Using PHP",
+    Icon: Home,
+    img: "/projects/dcg.PNG",
+    live: "https://dcgcoop.com.ng/",
+    code: "https://github.com/emmy-tech247/Loan-Management-System",
+    desc: "A loan management system designed to streamline loan applications, member records, approvals, repayments, transactions, and administrative workflows through a digital platform.",
+    tags: ["PHP", "HTML", "CSS", "MYSQL"],
+  },
+  
    {
     title: "Portfolio Website",
     Icon: LayoutDashboard,
