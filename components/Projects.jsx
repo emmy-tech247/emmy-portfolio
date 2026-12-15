@@ -5,7 +5,7 @@ import {
   Home,
   LayoutDashboard,
   ShoppingCart,
-} from "lucide-react";`
+} from "lucide-react";
 
 const projects = [
   {
@@ -20,10 +20,10 @@ const projects = [
   {
     title: "Revotech Global Technologies",
     Icon: LayoutDashboard,
-    img: "/projects/revotech.png",
+    img: "/projects/revotech-page.PNG",
     live: "https://revotech-global.netlify.app/",
     code: "https://github.com/emmy-tech247/emmy-web-studio",
-    desc: "Revotech Global Technologies is a web development agency building modern, responsive websites, web applications, business management systems, and digital solutions for businesses in Nigeria and worldwide..",
+    desc: "Revotech Global Technologies is a web development agency building modern, responsive websites, web applications, business management systems, and digital solutions for businesses",
     tags: ["React", "Next.js", "TypeScript"],
   },
   {
